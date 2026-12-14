@@ -496,145 +496,60 @@
       });
     </script>
 
-    <!-- ===== International Conference: AI (University of Haripur) ===== -->
-    <section class="aic-section" id="ai-conference">
+    <!-- ===== Partnerships & MoUs ===== -->
+    @php
+      $mous = [
+        ['name' => 'University of Haripur', 'place' => 'Haripur, KPK, Pakistan',
+         'photos' => ['assets/img/mou/haripur-2.jpeg', 'assets/img/mou/haripur-1.jpeg']],
+        ['name' => 'Hazara University, Mansehra', 'place' => 'Mansehra, KPK, Pakistan',
+         'photos' => ['assets/img/mou/hazara-1.jpeg', 'assets/img/mou/hazara-2.jpeg']],
+      ];
+    @endphp
+    <section class="mou-section" id="partnerships">
       <div class="container">
-        <div class="text-center">
-          <span class="aic-badge"><i class="fas fa-robot"></i> International Conference &middot; Registration Open</span>
+        <div class="text-center mb-5">
+          <span class="mou-badge"><i class="fas fa-handshake"></i> Partnerships</span>
+          <h2 class="mou-title">MoU Signing Ceremonies</h2>
+          <p class="mou-lead">CIASCE has signed Memoranda of Understanding with leading universities to collaborate on training, research and skills development.</p>
         </div>
-
-        <div class="aic-card">
-          <div class="aic-head">
-            <p class="aic-partner">Jointly organised by <b>CIASCE</b> &amp; <b>University of Haripur</b></p>
-            <h2 class="aic-title">Emerging Trends in Artificial Intelligence <span>Research, Innovation and Real-World Applications</span></h2>
-            <div class="aic-meta">
-              <span><i class="fas fa-calendar-days"></i> <b>Date:</b> 10 December 2026 (one day)</span>
-              <span><i class="fas fa-laptop"></i> <b>Mode:</b> Hybrid (in person &amp; online)</span>
-              <span><i class="fas fa-location-dot"></i> <b>Venue:</b> University of Haripur, Pakistan</span>
-              <span><i class="fas fa-video"></i> Live on Zoom</span>
-            </div>
-          </div>
-
-          <div class="aic-body">
-            <h3 class="aic-label">Key themes</h3>
-            <div class="aic-themes">
-              <div class="aic-theme"><span class="aic-theme-ic"><i class="fas fa-microchip"></i></span><h4>AI Fundamentals &amp; Emerging Trends</h4></div>
-              <div class="aic-theme"><span class="aic-theme-ic"><i class="fas fa-lightbulb"></i></span><h4>Research &amp; Innovation in AI</h4></div>
-              <div class="aic-theme"><span class="aic-theme-ic"><i class="fas fa-chart-line"></i></span><h4>Real-World Applications</h4><p>Agriculture, health, education, industry and more</p></div>
-              <div class="aic-theme"><span class="aic-theme-ic"><i class="fas fa-brain"></i></span><h4>Generative AI &amp; Prompt Engineering</h4></div>
-              <div class="aic-theme"><span class="aic-theme-ic"><i class="fas fa-code"></i></span><h4>Hands-on AI Tools &amp; Case Studies</h4></div>
-            </div>
-
-            <div class="aic-lists">
-              <div>
-                <h3 class="aic-label">Conference highlights</h3>
-                <ul>
-                  <li>Expert talks by academia &amp; industry experts</li>
-                  <li>Latest research &amp; innovations in AI</li>
-                  <li>Real-world case studies</li>
-                  <li>Interactive Q&amp;A and expert panel</li>
-                  <li>Networking &amp; collaboration opportunities</li>
-                </ul>
-              </div>
-              <div>
-                <h3 class="aic-label">Who should attend?</h3>
-                <ul>
-                  <li>Researchers and academics</li>
-                  <li>University students (undergraduate &amp; postgraduate)</li>
-                  <li>Industry professionals and innovators</li>
-                  <li>AI enthusiasts and policy makers</li>
-                </ul>
-                <p class="aic-cert"><i class="fas fa-award"></i> E-certificate for all participants</p>
+        <div class="row g-4">
+          @foreach ($mous as $mou)
+            <div class="col-lg-6">
+              <div class="mou-card">
+                <div class="mou-photos">
+                  @foreach ($mou['photos'] as $ph)
+                    <div class="mou-photo"><img loading="lazy" src="{{ asset($ph) }}" alt="MoU signing ceremony with {{ $mou['name'] }}"></div>
+                  @endforeach
+                </div>
+                <div class="mou-body">
+                  <span class="mou-tag">MoU signed</span>
+                  <h3>CIASCE &times; {{ $mou['name'] }}</h3>
+                  <p><i class="fas fa-map-marker-alt"></i> {{ $mou['place'] }}</p>
+                </div>
               </div>
             </div>
-
-            <div class="aic-cta">
-              <a href="https://forms.gle/28YMeHfBm1tFpKfe8" target="_blank" rel="noopener" class="aic-btn">Register Now <i class="fas fa-arrow-up-right-from-square"></i></a>
-              <span class="aic-cta-note">Official University of Haripur registration form</span>
-            </div>
-            <div class="aic-contact">
-              <a href="tel:+923334123220"><i class="fas fa-phone"></i> +92 333 4123220 (Pakistan)</a>
-              <a href="tel:+16477866307"><i class="fas fa-phone"></i> +1 647 786 6307 (Canada)</a>
-              <a href="mailto:ciasceacademy@gmail.com?subject={{ rawurlencode('AI Conference – University of Haripur') }}"><i class="fas fa-envelope"></i> ciasceacademy@gmail.com</a>
-            </div>
-          </div>
+          @endforeach
         </div>
       </div>
     </section>
 
     <style>
-      .aic-section { background: linear-gradient(180deg, #ffffff 0%, #eef4fb 100%); padding: 70px 0 60px; }
-      .aic-badge {
-        display: inline-flex; align-items: center; gap: 9px; background: linear-gradient(135deg,#2e7d32,#1b5e20); color: #fff;
-        font-weight: 700; letter-spacing: 1px; text-transform: uppercase; font-size: 0.82rem;
-        padding: 10px 22px; border-radius: 30px; margin-bottom: 26px; box-shadow: 0 10px 24px rgba(46,125,50,0.30);
-      }
-      .aic-card {
-        max-width: 1050px; margin: 0 auto; background: #fff; border-radius: 26px; overflow: hidden;
-        box-shadow: 0 30px 70px rgba(20,60,110,0.16);
-      }
-      .aic-head {
-        background: linear-gradient(140deg, #1e4f8f 0%, #163a6b 55%, #14532d 100%); color: #fff;
-        padding: 40px 44px 36px; text-align: center;
-      }
-      .aic-partner { margin: 0 0 14px; font-size: 0.95rem; color: #dbe8f7; }
-      .aic-partner b { color: #fff; }
-      .aic-title { font-weight: 800; font-size: 2.1rem; line-height: 1.25; color: #fff; margin: 0 auto 22px; max-width: 820px; }
-      .aic-title span { display: block; color: #9be29f; font-size: 1.35rem; font-weight: 700; margin-top: 8px; }
-      .aic-meta { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 12px; }
-      .aic-meta span {
-        background: rgba(255,255,255,0.13); border: 1px solid rgba(255,255,255,0.28); border-radius: 30px;
-        padding: 8px 16px; font-size: 0.88rem; color: #fff;
-      }
-      .aic-meta i { color: #9be29f; margin-right: 4px; }
-      .aic-body { padding: 36px 44px 38px; }
-      .aic-label { color: #163a6b; font-size: 0.8rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin: 0 0 14px; }
-      .aic-themes { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 28px; }
-      .aic-theme { background: #f4f8fd; border: 1px solid #e1eaf5; border-radius: 16px; padding: 20px 12px; text-align: center; }
-      .aic-theme-ic {
-        width: 48px; height: 48px; border-radius: 14px; margin: 0 auto 10px;
-        background: linear-gradient(135deg,#1e4f8f,#163a6b); color: #fff;
-        display: flex; align-items: center; justify-content: center; font-size: 1.15rem;
-      }
-      .aic-theme h4 { color: #163a6b; font-weight: 700; font-size: 0.9rem; margin: 0; line-height: 1.35; }
-      .aic-theme p { color: #667085; font-size: 0.78rem; margin: 6px 0 0; line-height: 1.4; }
-      .aic-lists { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 40px; margin-bottom: 28px; }
-      .aic-lists ul { list-style: none; margin: 0; padding: 0; }
-      .aic-lists li { position: relative; padding: 5px 0 5px 26px; color: #3a3a52; font-size: 0.94rem; }
-      .aic-lists li::before {
-        content: "\f058"; font-family: "Font Awesome 6 Free"; font-weight: 900; color: #2e7d32;
-        position: absolute; left: 0; top: 6px;
-      }
-      .aic-cert {
-        display: inline-flex; align-items: center; gap: 8px; margin: 14px 0 0; padding: 8px 14px; border-radius: 30px;
-        background: #e8f5e9; color: #1b5e20; font-weight: 700; font-size: 0.88rem;
-      }
-      .aic-cta { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px 20px; margin-bottom: 18px; }
-      .aic-btn {
-        display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #2e7d32, #1b5e20);
-        color: #fff; font-weight: 700; font-size: 1.05rem; padding: 15px 34px; border-radius: 30px; text-decoration: none;
-        box-shadow: 0 12px 26px rgba(46,125,50,0.32); transition: all 0.3s ease;
-      }
-      .aic-btn:hover { color: #fff; transform: translateY(-3px); box-shadow: 0 18px 34px rgba(46,125,50,0.42); }
-      .aic-cta-note { color: #667085; font-size: 0.9rem; }
-      .aic-contact { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 24px; border-top: 1px solid #eef0f4; padding-top: 18px; }
-      .aic-contact a { color: #3a3a52; font-size: 0.9rem; text-decoration: none; }
-      .aic-contact a:hover { color: #2e7d32; }
-      .aic-contact i { color: #2e7d32; margin-right: 6px; }
-      @media (max-width: 991px) {
-        .aic-themes { grid-template-columns: repeat(3, 1fr); }
-      }
-      @media (max-width: 767px) {
-        .aic-head { padding: 32px 22px 28px; }
-        .aic-title { font-size: 1.5rem; }
-        .aic-title span { font-size: 1.1rem; }
-        .aic-body { padding: 28px 22px 30px; }
-        .aic-themes { grid-template-columns: 1fr 1fr; }
-        .aic-lists { grid-template-columns: 1fr; }
-        .aic-btn { width: 100%; justify-content: center; }
-        .aic-cta-note { width: 100%; text-align: center; }
-        .aic-contact { flex-direction: column; align-items: center; }
-      }
+      .mou-section { padding: 70px 0; background: #fff; }
+      .mou-badge { display: inline-flex; align-items: center; gap: 8px; background: #e8f5e9; color: #1b5e20; font-weight: 600; font-size: .85rem; padding: 6px 16px; border-radius: 50px; }
+      .mou-title { font-family: 'Poppins', sans-serif; font-weight: 700; color: #14532d; margin: 14px 0 10px; }
+      .mou-lead { color: #555; max-width: 640px; margin: 0 auto; }
+      .mou-card { background: #fff; border-radius: 18px; overflow: hidden; height: 100%; box-shadow: 0 12px 34px rgba(20,83,45,0.12); transition: transform .35s ease, box-shadow .35s ease; }
+      .mou-card:hover { transform: translateY(-6px); box-shadow: 0 22px 46px rgba(46,125,50,0.2); }
+      .mou-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; background: #fff; }
+      .mou-photo { height: 210px; overflow: hidden; }
+      .mou-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+      .mou-card:hover .mou-photo img { transform: scale(1.05); }
+      .mou-body { padding: 18px 22px 20px; border-top: 4px solid #ffc93c; }
+      .mou-tag { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #2e7d32; margin-bottom: 4px; }
+      .mou-body h3 { font-family: 'Poppins', sans-serif; font-size: 1.2rem; font-weight: 700; color: #14532d; margin: 0 0 6px; }
+      .mou-body p { margin: 0; color: #666; font-size: .95rem; }
+      .mou-body p i { color: #2e7d32; margin-right: 4px; }
+      @media (max-width: 576px) { .mou-photos { grid-template-columns: 1fr; } .mou-photo { height: 220px; } }
     </style>
 
     <!-- ===== International Conference: Nukus ===== -->
