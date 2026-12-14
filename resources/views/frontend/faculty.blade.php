@@ -242,6 +242,28 @@
             </div>
           </div>
 
+          <!-- Card: Lt Col (R) Israr ul Haq Kamboh -->
+          <div class="col-lg-4 col-md-6">
+            <div class="fac-card">
+              <div class="fac-card-media">
+                <img loading="lazy" src="{{ asset('assets/img/person/israr-kamboh.jpeg') }}" alt="Lt Col (R) Israr ul Haq Kamboh" style="object-fit: contain; background: #fff;">
+                <div class="media-overlay">
+                  <h3>Lt Col (R) Israr ul Haq Kamboh</h3>
+                  <small>Registrar</small>
+                </div>
+              </div>
+              <div class="fac-card-body">
+                <span class="fac-tag">Administration</span>
+                <p class="fac-card-desc">Retired Lieutenant Colonel with 27 years of meritorious service in the Pakistan Army, followed by leadership of institutions under the Ministry of Defence and corporate experience.</p>
+                <div class="fac-stats">
+                  <div class="fac-stat"><b>27</b><small>Years Army Service</small></div>
+                  <div class="fac-stat"><b>MOD</b><small>Institutions Led</small></div>
+                </div>
+                <button class="fac-view-btn" data-bs-toggle="modal" data-bs-target="#facModal16">View Profile</button>
+              </div>
+            </div>
+          </div>
+
           <!-- Card: Dr. Mujahid Manzoor -->
           <div class="col-lg-4 col-md-6">
             <div class="fac-card">
@@ -1268,6 +1290,48 @@
               <span class="m-chip">Farmer Training &amp; Capacity Building</span><span class="m-chip">Conservation &amp; Regenerative Agriculture</span>
               <span class="m-chip">Agricultural Mechanization</span><span class="m-chip">Technology Demonstration &amp; Adoption</span>
             </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 16: Lt Col (R) Israr ul Haq Kamboh -->
+  <div class="modal fade fac-modal" id="facModal16" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header-band">
+          <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="fac-modal-head">
+          <img loading="lazy" class="fac-modal-avatar" src="{{ asset('assets/img/person/israr-kamboh.jpeg') }}" alt="Lt Col (R) Israr ul Haq Kamboh" style="object-fit: cover; object-position: center 30%; padding: 0;">
+          <div class="fac-modal-head-info">
+            <h2>Lt Col (R) Israr ul Haq Kamboh</h2>
+            <div class="fac-modal-role">Registrar</div>
+            <div class="fac-badges">
+              <span class="fac-badge"><i class="fas fa-shield-alt"></i> Pakistan Army (Retd)</span>
+              <span class="fac-badge"><i class="fas fa-university"></i> Institutional Administration</span>
+            </div>
+          </div>
+        </div>
+        <div class="fac-modal-body">
+          <p class="fac-modal-lead">Lt Col Israr ul Haq Kamboh (Retd) is a graduate of the Islamia University of Bahawalpur. After 27 years of meritorious service in the Pakistan Army, he joined the Ministry of Defence (MOD), where he managed various institutions, including medical colleges. He has also served in a multinational corporate company.</p>
+
+          <div class="m-section">
+            <h5><i class="fas fa-briefcase"></i> Professional Experience</h5>
+            <ul class="m-list">
+              <li><span class="mi-title">Registrar</span><span class="mi-sub">CIASCE</span></li>
+              <li><span class="mi-title">Institutional Administration</span><span class="mi-sub">Ministry of Defence &mdash; various institutions, including medical colleges</span></li>
+              <li><span class="mi-title">Corporate Service</span><span class="mi-sub">Multinational Corporate Company</span></li>
+              <li><span class="mi-title">Lieutenant Colonel (Retd) &mdash; 27 years of service</span><span class="mi-sub">Pakistan Army</span></li>
+            </ul>
+          </div>
+
+          <div class="m-section">
+            <h5><i class="fas fa-graduation-cap"></i> Education</h5>
+            <ul class="m-list">
+              <li><span class="mi-title">Graduate</span><span class="mi-sub">The Islamia University of Bahawalpur</span></li>
+            </ul>
           </div>
         </div>
       </div>
